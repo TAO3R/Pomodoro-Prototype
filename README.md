@@ -1,4 +1,4 @@
-#Pomodoro Prototype
+# Pomodoro Prototype
 
 An unfinished prototype of a Pomodoro + shader practice project.
 
